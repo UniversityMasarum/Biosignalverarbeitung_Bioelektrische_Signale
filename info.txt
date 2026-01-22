@@ -1,0 +1,10 @@
+Information zu import_hdf5.m:
+
+Es handelt sich um eine MATLAB-Funktion, welche wie folgt aufgerufen wird:
+[t,M,Marker_Time,Marker_Text] = import_hdf5
+
+Die Funktion gibt folgende Variablen zurück:
+t: Vektor der Abtastzeitpunkte
+M: Matrix mit Messwerten (eine Spalte pro Kanal)
+Marker_Time: Marker-Zeitpunkte (wenn vorhanden)
+Marker_Text: Marker-Beschriftungen (wenn vorhanden)
